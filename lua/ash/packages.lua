@@ -143,7 +143,6 @@ local plugins = {
         -- Group list and selection fallbacks live in lua/ash/glass.lua
         opts = function() return require('ash.glass').opts end,
     },
-    { 'fatih/vim-go' },
     { 'vim-test/vim-test' },
     {
         'smoka7/hop.nvim',

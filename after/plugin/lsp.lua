@@ -64,7 +64,7 @@ registry.refresh(function()
     if ok and not pkg:is_installed() then pkg:install() end
 end)
 require('mason-lspconfig').setup({
-    ensure_installed = { "vtsls" },
+    ensure_installed = { "vtsls", "gopls" },
     automatic_enable = {
         exclude = excluded_servers,
     },
